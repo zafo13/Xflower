@@ -1,0 +1,6 @@
+{
+  "name": "X FLOWER",
+  "description": "A fun and educational multiplication table game for kids. Grow beautiful flowers with correct answers!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
